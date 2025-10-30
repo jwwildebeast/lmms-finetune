@@ -1,0 +1,14 @@
+# Need to generate trainable dataset from the FFT plots
+ - Organize FFT plots into labeled folders based on the EPRI_TestCase.txt file (test schedule)
+ - Create json file with applicable structure for LLaVA model (1.5, 1.6, etc.)
+ - Ensure each entry in the json file includes:
+   - Image path
+   - Corresponding state label 
+   - Any additional metadata that might be required for training
+ - !!Make sure to backup the dataset - SFTP, GDrive, etc.!!
+  - Fine-tune the different versions of the LLaVA model with the new dataset
+  - Evaluate model performance and compare
+
+  - Try to find more comprehensive datasets for vibrational analysis training (assuming feasibility)
+  - Research optimization methods for performance
+  - Other potential domains (?)
